@@ -598,11 +598,14 @@ your Pull Requests.
 
 #### Why
 
-VS Code offers two answers:
+VS Code offers three answers:
 
 - **Sign in with VS Code**, which opens your browser and is what you want here
-- **Use Personal Access Token (PAT)**, for a host VS Code cannot sign in to, or an account you keep
-  separate
+- **Log in with the GitHub CLI (gh)**, for a GitHub Enterprise host VS Code cannot sign in to: the
+  extension opens a terminal and connects once you confirm in the browser. It reads **Install the
+  GitHub CLI (gh)** when the GitHub CLI is not on your computer, and **Use my GitHub CLI login (gh)**,
+  first in the list, when it is already logged in
+- **Use Personal Access Token (PAT)**, for an account you keep separate
 
 #### You should now see
 

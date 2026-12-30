@@ -640,11 +640,14 @@ mais ne sait rien de vos Pull Requests.
 
 #### Pourquoi
 
-VS Code propose deux réponses :
+VS Code propose trois réponses :
 
 - **Sign in with VS Code**, qui ouvre votre navigateur et qui est ce qu'il vous faut ici
-- **Use Personal Access Token (PAT)**, pour un hébergeur auquel VS Code ne sait pas se connecter, ou
-  un compte que vous gardez à part
+- **Log in with the GitHub CLI (gh)**, pour un hébergeur GitHub Enterprise auquel VS Code ne sait pas
+  se connecter : l'extension ouvre un terminal et se connecte dès que vous confirmez dans le
+  navigateur. Elle s'appelle **Install the GitHub CLI (gh)** quand la GitHub CLI n'est pas sur votre
+  ordinateur, et **Use my GitHub CLI login (gh)**, en tête de liste, quand elle est déjà connectée
+- **Use Personal Access Token (PAT)**, pour un compte que vous gardez à part
 
 #### Vous devriez voir
 

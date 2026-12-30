@@ -3,6 +3,10 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
+## 2026-12-30
+
+- Lab 1.2: the GitHub connection of the DevOps Pipeline offers a third answer, the login of the GitHub CLI.
+
 ## 2026-12-29
 
 - Lab 3.3: the file that deploys components only when they differ from the org is now `package-deploy-on-change-only.xml`.
